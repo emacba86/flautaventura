@@ -1,0 +1,13 @@
+{
+  "title": "Flautaventura",
+  "brief": "Boceto de un juego web amable para que un niño de 7 años practique las cinco notas de su flauta pentatónica.",
+  "artboards": [
+    {
+      "file": "01-mapa-estelar.html",
+      "title": "Mapa estelar",
+      "tradeoff": "Prioriza aventura y refuerzo positivo; la pantalla muestra un reto pero todavía no implementa audio ni evaluación de la flauta.",
+      "width": 980,
+      "height": 720
+    }
+  ]
+}
